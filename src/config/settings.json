@@ -1,0 +1,6 @@
+{
+  "output_dir": "output",
+  "unit_name": "UNIT01",
+  "interval_seconds": 300,
+  "file_retention_days": 7
+}
